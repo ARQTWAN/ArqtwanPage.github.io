@@ -1,0 +1,45 @@
+[debug] [2025-07-21T22:50:37.801Z] ----------------------------------------------------------------------
+[debug] [2025-07-21T22:50:37.808Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Stiven\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-07-21T22:50:37.809Z] CLI Version:   14.11.0
+[debug] [2025-07-21T22:50:37.809Z] Platform:      win32
+[debug] [2025-07-21T22:50:37.809Z] Node Version:  v22.16.0
+[debug] [2025-07-21T22:50:37.810Z] Time:          Mon Jul 21 2025 17:50:37 GMT-0500 (hora estándar de Colombia)
+[debug] [2025-07-21T22:50:37.810Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-07-21T22:50:37.824Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-07-21T22:50:37.825Z] > authorizing via signed-in user (jeisonzapatap@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\Stiven\Desktop\Pagina Artwan
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] but for now we'll just set up a default project.
+[info] 
+[info] i  If you want to create a project in a Google Cloud organization or folder, please use "firebase projects:create" instead, and return to this command when you've created the project. 
+[debug] [2025-07-21T23:09:20.581Z] Checked if tokens are valid: true, expires at: 1753141797167
+[debug] [2025-07-21T23:09:20.581Z] Checked if tokens are valid: true, expires at: 1753141797167
+[debug] [2025-07-21T23:09:20.588Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1/projects:checkProjectId [none]
+[debug] [2025-07-21T23:09:20.588Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"proposedId":"arqtewan"}
+[debug] [2025-07-21T23:09:21.210Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1/projects:checkProjectId 200
+[debug] [2025-07-21T23:09:21.211Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"projectIdStatus":"PROJECT_ID_AVAILABLE","suggestedProjectId":"arqtewan"}
+[debug] [2025-07-21T23:10:19.368Z] Checked if tokens are valid: true, expires at: 1753141797167
+[debug] [2025-07-21T23:10:19.368Z] Checked if tokens are valid: true, expires at: 1753141797167
+[debug] [2025-07-21T23:10:19.368Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects [none]
+[debug] [2025-07-21T23:10:19.369Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"projectId":"arqtewan","name":"arqtwan-site"}
+[debug] [2025-07-21T23:10:20.012Z] *** [apiv2] error from fetch(https://cloudresourcemanager.googleapis.com/v1/projects, {"headers":{},"method":"POST","signal":{},"body":"{\"projectId\":\"arqtewan\",\"name\":\"arqtwan-site\"}"}): FetchError: request to https://cloudresourcemanager.googleapis.com/v1/projects failed, reason: read ECONNRESET
+[debug] [2025-07-21T23:10:20.080Z] FirebaseError: Failed to make request to https://cloudresourcemanager.googleapis.com/v1/projects
+    at RetryOperation._fn (C:\Users\Stiven\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:261:31)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[error] 
+[error] Error: Failed to create project. See firebase-debug.log for more info.
